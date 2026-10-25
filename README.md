@@ -1,18 +1,30 @@
 # Himanshu Vishwakarma
-**AI Engineer** — LLM Systems · Agentic Architectures · Full-Stack AI
+**Applied AI Engineer** — Agentic RAG · LLM Evaluation · Voice AI
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3500&pause=1000&color=858585&width=600&lines=Building+intelligent+systems+that+close+the+gap+between+research+and+production.;LLMs+%C2%B7+Agents+%C2%B7+RAG+%C2%B7+Voice+AI+%C2%B7+Full-Stack;Precision+over+noise.+Shipped+over+promised." alt="Typing SVG" />
-
----
-I build production AI systems end-to-end — language model pipelines, agentic reasoning workflows, voice interfaces, and AI-native applications. I work at the layer where research meets real-world constraints, where the problem matters more than the stack, and where shipping is the only measure of done.
+I build production AI systems that work beyond a demo, with a focus on making LLM answers trustworthy: better retrieval, re-ranking, evaluation, and deployment as FastAPI services.
 
 ---
 
-**AI & LLMs** — GPT-4 · Claude · Mistral · LangChain · HuggingFace · RAG · Agents  
-**Languages** — Python · TypeScript · JavaScript  
-**Frontend** — Next.js · React · Tailwind CSS  
-**Backend** — Node.js · Flask · REST APIs  
-**Data** — Jupyter · scikit-learn · Pandas · NumPy · Vector Databases
+## Featured Projects
+
+- [**Agentic RAG with Self-Evaluation**](https://github.com/Himanshu-Vishwakarma-GH/Agentic-RAG-with-Self-Evaluation-Re-Ranking): a multi-agent system that plans retrieval, re-ranks context, and self-evaluates answer faithfulness.
+- [**Streaming Audio RAG Engine**](https://github.com/Himanshu-Vishwakarma-GH/Streaming-Audio-RAG-Engine): a full-duplex speech-to-speech AI engine with streaming audio RAG.
+- [**Speech-Lekha**](https://github.com/Himanshu-Vishwakarma-GH/Speech-Lekha): a local-first academic AI scribe with interactive co-authoring and multi-source RAG.
+- [**Medical QA with QLoRA**](https://github.com/Himanshu-Vishwakarma-GH/Llama-Medical-QA--Fine-Tune): fine-tuned Llama-3.1-8B for medical QA, improving accuracy from 62% to 89%.
+
+---
+
+## Experience
+
+- Co-Founder & AI Lead at NCP — 6+ production AI automation and document-extraction pipelines, 80% reduction in manual processing time.
+- LLM reasoning evaluation at Rochester Institute of Technology.
+- AI and agents contributor at GirlScript Summer of Code 2026.
+
+---
+
+## Core Stack
+
+Python, LangChain, FastAPI, PyTorch, QLoRA and Unsloth, Pinecone and Milvus, PostgreSQL, Redis, Docker, TypeScript
 
 ---
 ##  Certifications
