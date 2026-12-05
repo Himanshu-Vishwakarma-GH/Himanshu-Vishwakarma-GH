@@ -1,0 +1,25 @@
+user: Himanshu-Vishwakarma-GH
+
+show: [about, summary, languages, streaks]
+
+count:
+  private: true
+  orgs: true
+
+look:
+  style: floating
+  color: github
+  background: none
+
+cards:
+  about:
+    headline: "Hi, I'm *Himanshu Vishwakarma*"
+    lines:
+      - "Applied AI Engineer | Agentic RAG, LLM Evaluation & Voice AI"
+      - "I build production AI systems that work beyond a demo"
+      - "Currently building an agentic framework with Google ADK + LiteLLM"
+    facts:
+      Location: "Navi Mumbai, India"
+      Focus: "AI/ML and GenAI systems"
+  languages:
+    hide: [CSS, HTML]
