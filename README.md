@@ -32,20 +32,15 @@
 
 ## Professional Summary
 
-I build production AI systems that work beyond a demo, with a focus on making LLM answers trustworthy: better retrieval, re-ranking, evaluation, and deployment as FastAPI services.
+I build production AI systems that work beyond a demo — better retrieval, re-ranking, evaluation, and FastAPI deployment.
 
 ---
 
 ## Experience
 
-**Co-Founder & AI Lead — No Code Productions** | Feb 2026 – Present
-- Built 6+ production AI automation and document-extraction pipelines, cutting manual processing time by 80%.
-
-**LLM Reasoning Evaluation — Rochester Institute of Technology** | May – Jun 2026
-- Benchmarked LLM reasoning and evaluation as a remote AI Research Contributor.
-
-**Open Source Contributor — GirlScript Summer of Code 2026** | May 2026 – Present
-- Contributing to AI and agents in open source.
+**Co-Founder & AI Lead — No Code Productions** | Feb 2026 – Present — 6+ production AI automation and document-extraction pipelines; 80% less manual processing time.
+**LLM Reasoning Evaluation — Rochester Institute of Technology** | May – Jun 2026 — Benchmarked LLM reasoning and evaluation.
+**Open Source Contributor — GirlScript Summer of Code 2026** | May 2026 – Present — Contributing to AI and agents in open source.
 
 ---
 
@@ -78,17 +73,13 @@ I build production AI systems that work beyond a demo, with a focus on making LL
 
 ## Education
 
-**B.Tech, Computer Science & Engineering (AI & ML)** — Chhatrapati Shivaji Maharaj University, Panvel, Navi Mumbai | 2023 – 2027
-- CGPA: 8.98
+**B.Tech, Computer Science & Engineering (AI & ML)** — Chhatrapati Shivaji Maharaj University, Panvel, Navi Mumbai | 2023 – 2027 · CGPA 8.98
 
 ---
 
 ## Achievements
 
-- 🏆 **IBM Hackathon '26 Finalist**
-- 🌱 **GirlScript Summer of Code 2026** — Open Source Contributor
-- 🔬 **LLM Reasoning Evaluation** — Rochester Institute of Technology
-- 🚀 **Co-Founder & AI Lead** — No Code Productions
+🏆 **IBM Hackathon '26 Finalist** · 🌱 **GirlScript Summer of Code 2026** · 🔬 **LLM Reasoning Evaluation — RIT** · 🚀 **Co-Founder & AI Lead — NCP**
 
 ---
 
