@@ -40,16 +40,6 @@
 
 ---
 
-### 🚀 Featured Projects
-
-[![Agentic RAG](https://github-readme-stats.vercel.app/api/pin/?username=Himanshu-Vishwakarma-GH&repo=Agentic-RAG-with-Self-Evaluation-Re-Ranking&theme=dark)](https://github.com/Himanshu-Vishwakarma-GH/Agentic-RAG-with-Self-Evaluation-Re-Ranking)
-[![Streaming Audio RAG](https://github-readme-stats.vercel.app/api/pin/?username=Himanshu-Vishwakarma-GH&repo=Streaming-Audio-RAG-Engine&theme=dark)](https://github.com/Himanshu-Vishwakarma-GH/Streaming-Audio-RAG-Engine)
-
-[![Speech-Lekha](https://github-readme-stats.vercel.app/api/pin/?username=Himanshu-Vishwakarma-GH&repo=Speech-Lekha&theme=dark)](https://github.com/Himanshu-Vishwakarma-GH/Speech-Lekha)
-[![Medical QA](https://github-readme-stats.vercel.app/api/pin/?username=Himanshu-Vishwakarma-GH&repo=Llama-Medical-QA--Fine-Tune&theme=dark)](https://github.com/Himanshu-Vishwakarma-GH/Llama-Medical-QA--Fine-Tune)
-
----
-
 ### 🏆 Achievements
 
 - 🏆 **IBM Hackathon '26 Finalist**
